@@ -3,8 +3,8 @@ Welcome to the autoconfig-intellij-plugin wiki!
 These pages will give you more insights about the "Autoconfig" Jetbrains plugin and how to use it.
 
 Only a few steps are necessary to use the plugin in your project:
-* [prepare the .gitignore](Preparation-of-.idea-directory.md) 
-* add Autoconfig plugin to required plugins
+* [prepare the .gitignore](https://github.com/GEBIT/autoconfig-intellij-plugin/wiki/Preparation-of-.idea-directory) 
+* [add Autoconfig plugin to required plugins](https://github.com/GEBIT/autoconfig-intellij-plugin/wiki/Add-Autoconfig-plugin-to-required-plugins.md)
 * add `.idea/autoconfig/` project settings files
 * commit changes
 

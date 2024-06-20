@@ -2,7 +2,7 @@ Most IntelliJ projects are facing issues with the question "Which of the project
 
 So a good starting point for a `.gitignore` file might be the following:
 
-```
+```gitignore
 # User-specific stuff
 **/.idea/workspace.xml
 **/.idea/tasks.xml
