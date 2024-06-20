@@ -23,6 +23,7 @@ A complete external dependencies file could for example look like this:
 </project>
 ```
 
-After reloading the project, a balloon message is displayed, requesting the plugin:
+After reloading the project, a balloon message is displayed, requesting the plugin:  
+<img width="377" alt="requiredPlugins" src="https://github.com/GEBIT/autoconfig-intellij-plugin/assets/5389406/b113b69f-816b-4cc4-b11a-5b42626b349b">
 
 Note: this message will only appear for IDE installations that do not already contain the plugin. 
