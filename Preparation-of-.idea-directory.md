@@ -46,4 +46,6 @@ So a good starting point for a `.gitignore` file might be the following:
 
 Most of the remaining files may probably be safely added to the version control.
 
-(Please let us know, if there are files missing from the list.)
+(Please let us know if there are files missing from the list.)
+
+Note: in case some of the listed files have already been committed, remove them from version control.
