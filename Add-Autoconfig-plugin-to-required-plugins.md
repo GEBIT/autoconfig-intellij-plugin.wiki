@@ -1,0 +1,1 @@
+add Autoconfig plugin to required plugins
