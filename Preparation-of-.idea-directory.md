@@ -48,4 +48,4 @@ Most of the remaining files may probably be safely added to the version control.
 
 (Please let us know if there are files missing from the list.)
 
-Note: in case some of the listed files have already been committed, remove them from version control.
+Note: in case some of the listed files have already been committed it could be a good idea to remove them from version control.
