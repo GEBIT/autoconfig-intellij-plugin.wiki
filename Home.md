@@ -11,6 +11,6 @@ Only a few steps are necessary to use the plugin in your project:
 After that, all project members should perform the following steps:
 * pull the project changes
 * (re)open the project
-* if not yet installed, klick on the balloon message for Autoconfig plugin installation, and reopen the project again
+* if not yet installed, click on the balloon message for Autoconfig plugin installation and reopen the project again
 
 The project should then set up its IDE configuration automatically.
